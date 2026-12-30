@@ -1,0 +1,21 @@
+Move Visuals 1.0.5 - projekt do edycji (Minecraft 1.21.4, Fabric)
+
+JAK ZBUDOWAC
+1. Zainstaluj JDK 21 i IntelliJ IDEA.
+2. Otworz ten folder w IntelliJ jako projekt Gradle i poczekaj na pobranie zaleznosci.
+3. Terminal:  ./gradlew build     (Windows: gradlew.bat build)
+4. Gotowy mod:  build/libs/MoveVisuals-1.0.5+mc1.21.4.jar
+   Test w grze:  ./gradlew runClient
+
+GDZIE CO JEST (src/main)
+java/.../client/modules      - funkcje (hud, world, entity, camera, ambience)
+java/.../client/gui          - menu
+java/.../client/cosmetics    - kosmetyki
+resources/assets/move-visuals/lang/pl_pl.json - polskie teksty
+resources/assets/move-visuals/kosmetyki       - modele kosmetykow
+
+UWAGA
+- Kod pochodzi z dekompilacji i NIE byl jeszcze kompilowany z Minecraftem.
+  Pierwszy build moze pokazac bledy.
+- Czesc nazw zostala w postaci field_123 / comp_123 - to normalne.
+- Na podstawie "wifi Visuals" (PanPoppo), licencja MIT - zostaw LICENSE.txt.
